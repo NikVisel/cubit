@@ -1,0 +1,9 @@
+[package]
+name = "colinear"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num-complex = "0.4"
+num-traits = "0.2"
+roots = "0.0.8"
